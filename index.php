@@ -66,36 +66,39 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 ?>
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Login | CampusConnect</title>
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login | CampusConnect</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<main class="login-page">
-    <section class="login-box">
-        <h1>CampusConnect</h1>
-        <p>Sign in to continue</p>
+    <main class="login-page">
+        <section class="login-box">
+            <h1>CampusConnect</h1>
+            <p class="login-subtitle">
+                Access your campus events and activities
+            </p>
 
-        <?php if ($error): ?>
-            <p class="error"><?= htmlspecialchars($error) ?></p>
-        <?php endif; ?>
+            <?php if ($error): ?>
+                <p class="error"><?= htmlspecialchars($error) ?></p>
+            <?php endif; ?>
 
-        <form method="post" action="index.php">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email"
-                   placeholder="Enter your email" required>
+            <form method="post" action="index.php">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
-            <label for="password">Password</label>
-            <input type="password" id="password" name="password"
-                   placeholder="Enter your password" required>
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
 
-            <button class="button full" type="submit">Login</button>
-        </form>
+                <button class="button full" type="submit">Login</button>
+            </form>
 
-        <p>New student? <a href="student/register.php">Create an account</a></p>
-    </section>
-</main>
+            <p>Don't have an account? <a href="student/register.php">Create an account</a></p>
+        </section>
+    </main>
 </body>
+
 </html>
